@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Language App</string>
+    <string name="select_language">Select language</string>
+    <string name="login">Login</string>
+    <string name="Register">Register</string>
+    <string name="choose">Choose</string>
+</resources>

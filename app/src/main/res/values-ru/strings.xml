@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Language App</string>
+    <string name="select_language">Выберите язык</string>
+    <string name="login">Логин</string>
+    <string name="Register">Зарегистрироваться</string>
+    <string name="choose">Выбрать</string>
+</resources>
