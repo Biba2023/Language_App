@@ -30,7 +30,6 @@
             android:layout_height="wrap_content"
             android:fontFamily="@font/fredoka_one"
             android:text="Language App"
-
             android:textColor="@color/white"
             android:textSize="36sp" />
     </LinearLayout>

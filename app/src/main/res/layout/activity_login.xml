@@ -68,10 +68,11 @@
             android:textAllCaps="false"
             android:text="@string/choose"/>
         <TextView
+            android:id="@+id/theme"
             style="@style/TextAppearance.AppCompat"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Theme"
+            android:text="Switch to dark"
             android:textSize="40sp"
             android:fontFamily="@font/fredoka" />
         <EditText

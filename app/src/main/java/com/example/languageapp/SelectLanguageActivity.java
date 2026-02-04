@@ -36,26 +36,50 @@ public class SelectLanguageActivity extends AppCompatActivity {
         //Lingver.getInstance().setLocale(this, Lingver.getInstance().getLanguage());
         Button english = findViewById(R.id.english);
         Button russian = findViewById(R.id.russian);
+        Button belorussian = findViewById(R.id.russian);
         Button choose = findViewById(R.id.choose);
-        if (Lingver.getInstance().getLanguage().equalsIgnoreCase("en")){
+        choose.setText(Locale.getDefault().getLanguage());
+        if (Lingver.getInstance().getLanguage().equalsIgnoreCase("ru")){
             russian.setBackground(getResources().getDrawable(R.drawable.button_lang_checked));
-            english.setBackground(getResources().getDrawable(R.drawable.button_lang));
+            //english.setBackground(getResources().getDrawable(R.drawable.button_lang_checked));
+            belorussian.setBackground(getResources().getDrawable(R.drawable.button_lang));
         }
+        /*if (Locale.getDefault().getLanguage().equalsIgnoreCase("en")){
+            russian.setBackground(getResources().getDrawable(R.drawable.button_lang));
+            english.setBackground(getResources().getDrawable(R.drawable.button_lang_checked));
+            belorussian.setBackground(getResources().getDrawable(R.drawable.button_lang));
+        }
+        if (Locale.getDefault().getLanguage().equalsIgnoreCase("be")){
+            russian.setBackground(getResources().getDrawable(R.drawable.button_lang));
+            english.setBackground(getResources().getDrawable(R.drawable.button_lang));
+            belorussian.setBackground(getResources().getDrawable(R.drawable.button_lang_checked));
+
+        }*/
         russian.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
                 //russian.setBackground(getResources().getDrawable(R.drawable.button_lang_checked));
-                Lingver.getInstance().setLocale(SelectLanguageActivity.this, "en");
+                Lingver.getInstance().setLocale(SelectLanguageActivity.this, "ru");
                 recreate();
                 //english.setBackground(getResources().getDrawable(R.drawable.button_lang));
                 //AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
             }
         });
+        english.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Lingver.getInstance().setLocale(SelectLanguageActivity.this, "en");
+                recreate();
+            }
+        });
         choose.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                finish();
-                startActivity(new Intent(SelectLanguageActivity.this, LoginActivity.class));
+                /*startActivity(new Intent(SelectLanguageActivity.this, LoginActivity.class));
+                finish();*/
+                Intent intent = new Intent(SelectLanguageActivity.this, LoginActivity.class);
+                intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                startActivity(intent);
             }
         });
 
